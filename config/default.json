@@ -1,0 +1,31 @@
+{
+  "api": {
+    "baseUrl": "https://api.balldontlie.io/v1",
+    "timeout": 10000,
+    "maxRetries": 3
+  },
+  "display": {
+    "colors": {
+      "scheduled": "blue",
+      "in_progress": "yellow",
+      "finished": "green"
+    },
+    "table": {
+      "columnWidths": [10, 40, 15, 20]
+    }
+  },
+  "scheduler": {
+    "intervals": {
+      "inProgress": 30000,
+      "scheduled": 300000,
+      "finished": 600000,
+      "default": 30000
+    },
+    "maxErrors": 3
+  },
+  "features": {
+    "autoClear": true,
+    "showStats": true,
+    "groupGames": true
+  }
+}
